@@ -1,4 +1,4 @@
-/* style.css — Premium cinematic UI (English text) */
+/* style.css ï¿½ Premium cinematic UI (English text) */
 /* Modern dark glass look with subtle motion */
 
 :root {
@@ -28,7 +28,17 @@ html, body {
     background: radial-gradient(800px 400px at 10% 10%, rgba(255,120,40,0.04), transparent), radial-gradient(600px 320px at 90% 90%, rgba(255,60,60,0.03), transparent), var(--bg);
     color: #eaf3ff
 }
+body {
+  background: linear-gradient(135deg, #000000, #1a1a1a, #3a2f1b, #c8a96a);
+  background-size: 300% 300%;
+  animation: bgMove 12s ease infinite;
+}
 
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
 .app {
     max-width: var(--container);
     margin: 28px auto;
